@@ -1,6 +1,8 @@
 ### 1. Implemente o método exibirPrompt(): 
 1.1 escreve o prompt de linha de comando do shell
+
 1.2 indica qual o usuário está utilizando e qual o diretório de trabalho atual.
+
 1.3 prompt do nosso shell é da forma “login#UID:workdir>”.
 
 #### Exemplo:
@@ -11,7 +13,9 @@ alunos2012#1337:/home/shared/%
 #
  
 ### 2. Implemente o método lerComando(): 
+
 2.1 ler o comando digitado pelo usuário
+
 2.2 criar uma instância da classe ComandoPrompt, que será utilizada adiante pelo programa do shell para interpretar e executar o comando. 
 
 As especificações desse método e do construtor de ComandoPrompt encontram-se na página de bibliografia deste projeto. Leia-as e implemente-as.
@@ -20,16 +24,27 @@ As especificações desse método e do construtor de ComandoPrompt encontram-se 
 
 ### 3. Implemente o método executarComando():
 Recebe o comando lido e seus parâmetros para realizar uma ação, desde que o comando seja entendido e suportado. Os comandos suportados são: 
+
 3.1 encerrar: termina o programa retornando 0 (significa que terminou com sucesso, sem erros);
+
 3.2 relogio: exibe a data e a hora atual do sistema. Implementar esta ação no método exibirRelogio();
+
 3.3 la: lista os nomes de todos os arquivos e diretórios do atual diretório de trabalho, um em cada linha. Implementar esta ação no método escreverListaArquivos().
+
 3.4 cd: cria um novo diretório com nome definido pelo primeiro argumento em ComandoPrompt::getArgumentos. Este diretório é colocado no diretório atual de trabalho. Implementar esta ação no método criarNovoDiretorio();
+
 3.5 ad: apaga o diretório especificado pelo primeiro argumento em ComandoPrompt::getArgumentos. Implementar esta ação no método apagarDiretorio();
+
 3.6 mdt: troca o atual diretório de trabalho pelo especificado pelo primeiro argumento em ComandoPrompt::getArgumentos. Implementar esta ação no método mudarDiretorioTrabalho();
 
 ### 4. Implemente o método executarPrograma():
+
 4.1 Se comando não for nenhum dos embutidos no requisito 3, executarComando() repassa o comando e argumentos para executarPrograma();
+
 4.2 executarPrograma() obtém uma lista com todos os arquivos do diretório de trabalho atual e verifica se algum deles tem o mesmo nome do comando. Se não houver, o shell indica que o comando ou programa não existe e abre o prompt para o usuário;
+
 4.3 Se houver um arquivo com o mesmo nome de comando, executarPrograma verifica se esse arquivo tem permissão de execução. Se não houver, o terminal indica que o arquivo não tem permissão para execução;
+
 4.4 Se o arquivo tiver permissão, executarPrograma() cria um novo processo, que inicia execução enquanto o processo do shell espera por seu término para prosseguir para o próximo comando.
+
 4.5 Quando o processo lançado se encerrar, o shell volta ao prompt, lançando uma mensagem indicando erro na execução do processo filho caso seu valor de retorno seja diferente de 0.
