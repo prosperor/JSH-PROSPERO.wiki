@@ -1,3 +1,5 @@
+# Inicio
+
 ### 1. Implemente o método exibirPrompt(): 
 [#1.1](https://github.com/prosperor/JSH-PROSPERO/issues/1) escreve o prompt de linha de comando do shell 
 
@@ -48,3 +50,15 @@ Recebe o comando lido e seus parâmetros para realizar uma ação, desde que o c
 [#4.4](https://github.com/prosperor/JSH-PROSPERO/issues/13) Se o arquivo tiver permissão, executarPrograma() cria um novo processo, que inicia execução enquanto o processo do shell espera por seu término para prosseguir para o próximo comando.
 
 [#4.5](https://github.com/prosperor/JSH-PROSPERO/issues/12) Quando o processo lançado se encerrar, o shell volta ao prompt, lançando uma mensagem indicando erro na execução do processo filho caso seu valor de retorno seja diferente de 0.
+
+# Configuração do Maven
+
+A partir do projeto do Jsh, iniciado na disciplina de Sistemas Operacionais, seguem as próximas mudanças e evoluções:
+
+4.6 Transforme a estrutura de diretórios do código do projeto para se adequar ao Maven.
+
+4.7 Crie uma configuração Maven pom.xml para o projeto e certifique-se de que ele consegue cumprir o ciclo de contrução completo, gerando o .JAR funcional ao final, na pasta target.
+
+4.8 Utilizar o Maven SCM para configurar o projeto Jsh, de forma que ele tenha releases automáticos toda vez que uma nova versão for lançada, indicada por um incremento em x, y ou z, do padrão de versões _semver_, utilizado tanto pelo GitHub quanto pelo Maven.
+
+4.9 Produzir um arquivo de unit testing, com o junit.
